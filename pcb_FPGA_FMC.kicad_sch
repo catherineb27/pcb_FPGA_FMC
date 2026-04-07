@@ -7534,7 +7534,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50"
 			(at 167.64 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,7 +7616,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50"
 			(at 88.9 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7873,7 +7873,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50"
 			(at 205.74 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8383,7 +8383,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50"
 			(at 129.54 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
